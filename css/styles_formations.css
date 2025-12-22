@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', 'Segoe UI', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+    background: #1a1a1a;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    padding: 0 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #00C9FF;
+}
+
+main {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 0;
+}
+
+.split-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.split {
+    flex: 1;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: flex 0.8s ease-in-out;
+    overflow: hidden;
+}
+
+.left {
+    background: #0056a7;
+    background-size: cover;
+    background-position: center;
+}
+
+.right {
+    background: #051832;
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    transition: background 0.5s;
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    padding: 40px;
+    transform: translateY(0);
+    transition: transform 0.5s;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #00C9FF;
+    color: #051832;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    border: 2px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+    color: #0056a7;
+    transform: scale(1.05);
+}
+
+.split.left:hover {
+    flex: 2;
+}
+
+.split.left:hover .overlay {
+    background: rgba(0, 86, 167, 0.7);
+}
+
+.split.right:hover {
+    flex: 2;
+}
+
+.split.right:hover .overlay {
+    background: rgba(5, 24, 50, 0.8);
+}
+
+.split-container:hover .split:not(:hover) {
+    filter: brightness(0.7);
+}
+
+#footer {
+    background: linear-gradient(280deg, #051832 7%, #163767);
+    color: #fff;
+    padding: 60px 20px 20px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    position: relative;
+    z-index: 10;
+    border-top: 4px solid #00C9FF;
+}
+
+#footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#footer a:hover {
+    color: #e0e0e0;
+    text-decoration: underline;
+}
+
+#footer .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#footer .adresses {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    list-style: none;
+    padding: 0;
+}
+
+#footer .adresses li {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+}
+
+#footer .adresse-ville {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+#menu-pied-de-page.menu-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 30px;
+}
+
+#menu-pied-de-page > li {
+    flex: 1;
+    min-width: 150px;
+    margin: 10px;
+}
+
+#menu-pied-de-page .menu-title {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #8ab4f8;
+    display: block;
+    margin-bottom: 15px;
+}
+
+#menu-pied-de-page .sub-menu {
+    list-style: none;
+    padding: 0;
+}
+
+#menu-pied-de-page .sub-menu li {
+    margin-bottom: 8px;
+}
+
+.nav-buttons {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.nav-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0055A4, #00C9FF);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 85, 164, 0.4);
+    transition: all 0.3s;
+}
+
+.nav-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 30px rgba(0, 85, 164, 0.6);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #cbd5e0;
+}
+
+.footer-bottom .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.legal-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.legal-links a {
+    color: #cbd5e0;
+    transition: color 0.3s;
+}
+
+.legal-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .split-container {
+        flex-direction: column;
+    }
+    
+    header {
+        padding: 0 20px;
+        height: 70px;
+    }
+    
+    nav {
+        display: none;
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+    }
+    
+    p {
+        font-size: 1rem;
+    }
+    
+    .footer-bottom .wrap {
+        flex-direction: column-reverse;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .legal-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    #footer .adresses,
+    #menu-pied-de-page.menu-footer {
+        flex-direction: column;
+    }
+}
