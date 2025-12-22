@@ -1,1 +1,237 @@
+<!DOCTYPE html>
 
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/styles_PGE.css">
+        <title>Programme Grande École(PGE) - Efrei</title>
+        <script type="text/javascript" src="../js/PGE.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <div id="logo">
+                <a href="acceuil.html">
+                    <img src="../img/Efrei-logo-couleur.svg" alt="Logo de l'Efrei" width="150" height="150"  class="custom-logo" decoding="async" fetchpriority="high">
+                </a>
+            </div>
+
+            <nav>
+                <a href="equipe_enseignante.html">Equipe Enseignante</a>
+                <a href="formations.html">Formations</a>
+                <a href="ressources.html">Ressources</a>
+                <a href="vie_etudiante.html">Vie Étudiante</a>                
+                <a href="FAQ.html">FAQ</a>
+                <a href="apropos.html">À Propos</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Programme Grande École (PGE)</h1>
+            <p class="tagline">Ingénieur Généraliste du Numérique</p>
+            <p class="desc">5 ans pour devenir un expert technique et un manager responsable.</p>
+            <a href="#structure" class="btn-cta">Découvrir le cursus</a>
+        </div>
+        </section>
+
+        <div class="main-container">
+        
+        <section id="structure" class="section-padding">
+            <h2 class="section-title">Un Cursus en 2 Étapes</h2>
+            <div class="timeline-container">
+                <div class="timeline-card left">
+                    <div class="card-content">
+                        <div class="icon-box">🎓</div>
+                        <h3>Cycle Préparatoire (2 ans)</h3>
+                        <p>L'acquisition des fondamentaux.</p>
+                        <ul>
+                            <li><strong>5 Prépas au choix :</strong> Scientifique, Internationale, Bio-numérique, Rentrée Décalée, ou Prépa Plus.</li>
+                            <li>Projets transverses et Humanités.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-connector">➜</div>
+
+                <div class="timeline-card right">
+                    <div class="card-content">
+                        <div class="icon-box">🚀</div>
+                        <h3>Cycle Ingénieur (3 ans)</h3>
+                        <p>La professionnalisation et l'expertise.</p>
+                        <ul>
+                            <li>Tronc commun solide (Management & Tech).</li>
+                            <li>Expérience internationale obligatoire.</li>
+                            <li>Choix d'une <strong>Majeure</strong> de spécialisation.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="majors" class="section-padding bg-light">
+            <h2 class="section-title">Nos Majeures d'Expertise</h2>
+            <p class="subtitle">Glissez pour découvrir les spécialisations technologiques</p>
+            
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev-btn" id="prevBtn">&#10094;</button>
+                
+                <div class="carousel-track-container">
+                    <ul class="carousel-track" id="track">
+                        
+                        <li class="carousel-slide current-slide">
+                            <div class="major-card">
+                                <div class="card-header color-data">
+                                    <span><img src="../img/Data-Science-img.jpg" alt="Data Science"></span>
+                                </div>
+                                <div class="card-body">
+                                    <h3>Data Science</h3>
+                                    <p>Maîtrisez le Big Data et l'Intelligence Artificielle. Devenez l'architecte de la donnée pour guider la stratégie des entreprises.</p>
+                                    <span class="tag">IA & Machine Learning</span>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="carousel-slide">
+                            <div class="major-card">
+                                <div class="card-header color-secu">
+                                    <span><img src="../img/securite-reseaux-img.jpeg" alt="Sécurité & Réseaux"></span>
+                                </div>
+                                <div class="card-body">
+                                    <h3>Sécurité & Réseaux</h3>
+                                    <p>Protégez les infrastructures critiques. Audit, architecture réseaux et cybersécurité pour contrer les nouvelles menaces.</p>
+                                    <span class="tag">Cybersécurité</span>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="carousel-slide">
+                            <div class="major-card">
+                                <div class="card-header color-emb">
+                                    <span><img src="../img/Systeme-embarque-img.jpg" alt="Systèmes Embarqués"></span>
+                                </div>
+                                <div class="card-body">
+                                    <h3>Systèmes Embarqués</h3>
+                                    <p>Concevez l'intelligence des objets : Véhicules autonomes, IoT, Robotique et Smart Cities.</p>
+                                    <span class="tag">IoT & Électronique</span>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="carousel-slide">
+                            <div class="major-card">
+                                <div class="card-header color-it">
+                                    <span><img src="../img/information-technology-img.jpg" alt="Information Technology"></span>
+                                </div>
+                                <div class="card-body">
+                                    <h3>Information Technology</h3>
+                                    <p>Pilotez la transformation numérique. Architecture logicielle, Cloud computing et gestion de projets complexes.</p>
+                                    <span class="tag">Dev & Management</span>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="carousel-btn next-btn" id="nextBtn">&#10095;</button>
+            </div>
+            
+            <div class="carousel-nav" id="carouselNav">
+                </div>
+        </section>
+
+        <section id="pro" class="section-padding">
+            <div class="pro-banner">
+                <div class="pro-text">
+                    <h2>L'Apprentissage</h2>
+                    <h3>L'Excellence sans frais de scolarité</h3>
+                    <p>Boostez votre employabilité en alternant école et entreprise. Une immersion totale pour acquérir une expérience significative avant même le diplôme.</p>
+                    <button class="btn-outline">En savoir plus</button>
+                </div>
+                <div class="pro-visual">
+                    <span>💼</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+        
+
+    <footer id="footer" role="contentinfo" >
+        <div class="wrap">
+            <ul class="adresses">
+                <li>
+                    <address>
+                        <p class="adresse-ville">Accueil</p>
+                        <p><a href="tel:+33188289000">+33 188 289 000</a></p>
+                    </address>
+                </li>
+                <li>
+                    <address>
+                        <p class="adresse-ville">Campus Paris</p>
+                        <p><a href="tel:+33188289001">+33 188 289 001</a><br>
+                            <a href="mailto:admissions@efrei.fr">admissions@efrei.fr</a><br>
+                            30-32 Av. de la République, 94800 Villejuif
+                        </p>
+
+                    </address>
+                </li>
+                <li>
+                    <address>
+                        <p class="adresse-ville">Campus Bordeaux</p>
+                        <p><a href="tel:+33582060162">+33 582 060 162</a><br>
+                            <a href="mailto:admissions@efrei.fr">admissions@efrei.fr</a><br>
+                            83 Rue Lucien Faure, 33000 Bordeaux</p>
+                    </address>
+                </li>
+            </ul>
+            <ul id="menu-pied-de-page" class="menu-footer">
+                <li ><span class="menu-title">Formations</span>
+                    <ul class="sub-menu">
+                        <li ><a href="PGE.html">PGE</a></li>
+                        <li ><a href="PEX.hmtl">PEX</a></li>
+                    </ul>
+                <li><span class="menu-title">Vie étudiante</span>
+                    <ul class="sub-menu">
+                        <li><a href="Vie_etudiante.html">Associations</a></li>
+                        <li><a href="Vie_etudiante.html">Campus</a></li>
+                        <li><a href="Vie_etudiante.html">Logements</a></li>
+                    </ul>
+                </li>
+                <li class=" menu-item "><span class="menu-title">Ressources</span>
+                    <ul class="sub-menu">
+                        <li><a href="informations.html"></a></li>
+                        <li ><a href="https://www.efrei.fr/aide-et-accessibilite-du-site-efrei/">Aide et accessibilité</a></li>
+                        <li ><a href="banque-de-sujets.html">Banque de sujets</a></li>
+                    </ul>
+                </li>  
+                <li><span class="menu-title">Contacts</span>
+                    <ul class="sub-menu">
+                        <li><a href="https://help.efrei.fr/hc/fr/requests/new">Contactez-nous</a></li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="https://www.efrei.fr/presse/">Espace Presse</a></li>
+                        <li><a href="apropos.html">A propos</a></li>
+                    </ul>
+                </li>
+            </ul>
+           <div class="nav-buttons">
+                <button class="nav-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">↑</button>
+                <button class="nav-btn" onclick="window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'})" aria-label="Aller en bas">↓</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+                <div class="wrap">
+                <p class="copyright">© 2025 Efrei – Tous droits réservés</p>
+                <ul class="legal-links">
+                    <li><a href="#">Mentions légales</a></li>
+                    <li><a href="#">Données personnelles</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    </body>
+</html>
